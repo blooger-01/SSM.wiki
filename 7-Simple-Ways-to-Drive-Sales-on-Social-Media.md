@@ -1,5 +1,7 @@
 You are using social media to connect with fans and grow your brand. But you want to start using the channel to make more sales. This is an excellent idea. In fact, Econsultancy found that social media is one of the top five marketing channels for generating a solid ROI.
 
+![Social Media marketing](https://assets.website-files.com/5f22271f4a92a90a8198c6ef/5f580e61444e9cfab4e04276_28%20(1).png)
+
 
 You’re probably already investing in other channels, such as email marketing, content marketing, SEO, and PPC. Now is the time to ramp up your [Social Media Marketing ](https://www.easymarketing.co.uk/social-media-marketing/) strategy, and really get those sales rolling.
 In this post, you will learn some of the most effective ways to use social media to increase sales and revenue. While many of these will generate direct revenue, some play an important role in driving indirect revenue as well.
